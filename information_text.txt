@@ -1,0 +1,19 @@
+2. Personal Website
+    1. Summary
+        1. Hey there, I am a robotics engineer pursuing my masters degree at ASU focused on learning-based control and policy generation for real-world robotic systems. I have spent the last two years researching in robot learning, with hands-on experience developing reinforcement learning and diffusion-based policies and deploying them from simulation to physical platforms. I am super comfortable working across the full robotics stack, including perception, state estimation, and control, with strong experience in ROS, Python, and GPU-accelerated ML. I am always interested in building with foundation models like VLA’s, World models to develop robotic systems that operate reliably outside controlled environments.
+    2. List of Publications
+    3. List of Projects
+        1. Goal Conditioned RL for tabletop manipulation
+            1. Implemented a goal-conditioned reinforcement learning framework for multi-object robotic manipulation using an Entity Interaction Transformer (EIT) with object-centric visual representations derived from Deep Latent Particles. Trained the agent using TD3 with Hindsight Experience Replay in simulated IsaacGym environments, enabling it to learn from pixel observations and generalize across varying numbers of objects.
+        2. PPO based framework for autonomous driving in Deep Racer
+            1. Project focuses on training a **reinforcement learning (RL) agent** for autonomous driving using **AWS DeepRacer**. Designed an agent that can **navigate race tracks efficiently and safely** using **PPO (Proximal Policy Optimization)**
+        3. Design and Fabrication of peltier based thermoelectric battery cooling system.
+            1. Designed an intelligent battery thermal management system that regulates the battery temperature of two wheeler electric vehicles. The system leverages the thermoelectric effect of peltiers to reject heat into liquid heat sinks and the surrounding environment.
+        4. Improving transformer efficiency using AdaLN-zero for robot manipulation
+            1. Implemented and improved a **diffusion-based visuomotor policy** for robotic manipulation by reproducing the Push-T task from Diffusion Policy (Chi et al., 2024) and proposed a modification to replace cross-attention conditioning with **Adaptive Layer Normalization Zero (AdaLN-Zero)** to reduce computational overhead and improve transformer efficiency.
+        5. Balancing of a two wheeled segway robot
+            1. Modeled and stabilized a **two-wheeled self-balancing Segway robot** using modern control theory by formulating a state-space representation of the system as an inverted pendulum. Analyzed system properties including **controllability, observability, and stability**, identifying inherent instability in the open-loop system. Designed a **state-feedback controller using pole placement** to achieve desired performance (reduced settling time and controlled overshoot), and validated results through MATLAB simulations, demonstrating stable closed-loop behavior with asymptotic and BIBO stability. 
+        6. Design of Thrust Controller for Propeller-Based
+        UAV’s
+            1. Developed a thrust controller for propeller-based UAVs to maintain constant thrust despite changes in air density with altitude. Designed a PID controller in Simulink to adjust motor RPM based on thrust error. Propeller dynamics are modeled using Blade Element Theory and validated through CFD simulations. 
+            
